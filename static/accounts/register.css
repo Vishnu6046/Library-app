@@ -1,0 +1,32 @@
+
+.register-card {
+    width: 100%;
+    background-color: #fd7f7f00;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    padding: 2rem;
+}
+
+
+.register-card button {
+    transition: background-color 0.3s ease;
+} 
+
+.register-card button:hover {
+    background-color: #0056b3;
+}
+
+
+.register-card h2 {
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+
+.register-card .alert {
+    margin-bottom: 20px;
+}
+
+h2, .form-label, p {
+    color: aliceblue;
+}

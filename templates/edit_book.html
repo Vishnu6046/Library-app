@@ -1,0 +1,46 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>edit_book</title>
+    <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}">
+    <link rel="stylesheet" href="{% static 'library/edit_book.css' %}">
+</head>
+<body>
+    <div class="container mt-4">
+    <h2>Edit Book</h2>
+    <form method="POST">
+        {% csrf_token %}
+        <div class="mb-3">
+            <label for="id_title" class="form-label">Title</label>
+            {{ form.title }}
+        </div>
+        <div class="mb-3">
+            <label for="id_author" class="form-label">Author</label>
+            {{ form.author }}
+        </div>
+        <div class="mb-3">
+            <label for="id_genre" class="form-label">Genre</label>
+            {{ form.genre }}
+        </div>
+        <div class="mb-3">
+            <label for="id_published_date" class="form-label">Published Date</label>
+            {{ form.published_date }}
+        </div>
+        <div class="mb-3">
+            <label for="id_price" class="form-label">Price</label>
+            {{ form.price }}
+        </div>
+        <div class="mb-3">
+            <label for="id_category" class="form-label">Category</label>
+            {{ form.category }}
+        </div>
+        <button type="submit" class="btn btn-update">Update</button>
+        <a href="{% url 'book_list' %}" class="btn btn-secondary">Cancel</a>
+    </form>
+</div>
+</body>
+</html>
